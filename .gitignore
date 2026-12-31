@@ -1,0 +1,36 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.vscode/
+
+# Imported third-party asset packs & fonts (import from Unity Asset Store / original packs)
+Assets/SPUM/
+Assets/SPUM.meta
+Assets/2D Pixel Art Platformer Biome - American Forest/
+Assets/2D Pixel Art Platformer Biome - American Forest.meta
+Assets/Thaleah_PixelFont/
+Assets/Thaleah_PixelFont.meta
+Assets/BoldPixels/
+Assets/BoldPixels.meta
+Assets/Art/Fonts/
+Assets/Resources/MenuFont*
