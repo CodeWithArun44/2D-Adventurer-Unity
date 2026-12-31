@@ -33,4 +33,3 @@ A 2D cartoon run-and-gun platformer built in **Unity 6 (6000.6.11f1)**.
 
 ## Credits
 - See [CREDITS.md](CREDITS.md) for audio and procedural asset licensing.
-- Built with AI assistance.
